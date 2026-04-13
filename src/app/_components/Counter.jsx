@@ -1,0 +1,17 @@
+// src/app/_components/Counter.jsx
+"use client";
+
+import { useState } from "react";
+
+export default function Counter() {
+  const [count, setCount] = useState(0);
+
+  return (
+    <div>
+      <h2>Counter</h2>
+      <p>Giá trị hiện tại: {count}</p>
+      <button onClick={() => setCount(count + 1)}>Tăng</button>
+      <button onClick={() => setCount(count - 1)}>Giảm</button>
+    </div>
+  );
+}
